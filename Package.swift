@@ -20,7 +20,7 @@ let package = Package(
     ],
     dependencies: [
         // Mark: Dependencies Begin
-        .package(url: "https://github.com/AddApptr/AATKit.git", exact: "3.19.0-beta1"),
+        .package(url: "https://github.com/AddApptr/AATKit.git", exact: "3.19.0"),
         // Mark: Dependencies End
     ],
     // Mark: Targets
@@ -38,13 +38,13 @@ let package = Package(
         // Mark: Binary Targets
         .binaryTarget(
             name: "AATAppConsentAdapter",
-            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/aatkit/ios/spm/3.19.0-beta1/AATAppConsentAdapter.zip",
-            checksum: "d61e780a50b6b9d301a47d1016dd8691f70dd2aa575465798cb77e80a78203e1"
+            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/aatkit/ios/spm/3.19.0/AATAppConsentAdapter.zip",
+            checksum: "36965e9ebd1758a469003ade2d1639a2b5265ca9d11711aa1f46424b7ed113d8"
         ),
         .binaryTarget(
             name: "AATAppConsent",
-            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/aatkit/ios/spm/3.19.0-beta1/AppConsent.zip",
-            checksum: "ffb8695618df697f33a8f53961f5ed3a7ad7d4c1ad1f215f1b97dcdb8c04a8e2"
+            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/aatkit/ios/spm/3.19.0/AppConsent.zip",
+            checksum: "f86f26d82f028bbb0024ab7d758c708ef338b3dff763a30ba1b4e30ba6b315b6"
         ),
     ]
 )
